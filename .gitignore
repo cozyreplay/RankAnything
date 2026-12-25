@@ -1,0 +1,7 @@
+# Your rankings and pictures
+data/
+demo-data/
+
+node_modules/
+*.log
+.env

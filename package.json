@@ -1,0 +1,9 @@
+{
+  "name": "rankanything",
+  "version": "0.1.0",
+  "description": "Rank anything from 0 to 10, grouped into categories and lists",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

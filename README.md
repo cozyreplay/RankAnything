@@ -20,11 +20,21 @@ Rank anything from 0 to 10, decimals included (5.64 is fine).
 
 <sub>The rankings, scores and artwork shown are made up.</sub>
 
-## Run
+## Install
 
-    npm start
+You need [Node](https://nodejs.org) 18 or newer. There are no dependencies to install.
 
-Then open http://127.0.0.1:3001. Needs Node 18 or newer, with no dependencies to install.
+1. Download `RankAnything.zip` from the [Releases page](https://github.com/cozyreplay/RankAnything/releases).
+2. Extract it.
+3. Open a terminal in the extracted `RankAnything` folder and run:
+
+       npm start
+
+4. Open http://127.0.0.1:3001.
+
+It starts empty, ready for your first category.
+
+To run from source instead, clone the repository and run `npm start` in it.
 
 ## Using it
 

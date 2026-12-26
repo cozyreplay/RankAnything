@@ -5,3 +5,6 @@ demo-data/
 node_modules/
 *.log
 .env
+
+# Release package
+RankAnything.zip
